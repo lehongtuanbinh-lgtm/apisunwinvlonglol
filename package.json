@@ -1,0 +1,19 @@
+{
+  "name": "vilong-data-stream",
+  "version": "1.0.0",
+  "description": "Sun Win Data Stream API Server by Vi Long Elite",
+  "main": "apitxsun.js",
+  "scripts": {
+    "start": "node apitxsun.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Vi Long Elite",
+  "license": "ISC"
+}
